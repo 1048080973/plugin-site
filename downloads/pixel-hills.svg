@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 160 90" shape-rendering="crispEdges">
+  <title>Day off — Pixel hills</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#469df8"/><stop offset="1" stop-color="#a3deff"/></linearGradient>
+    <g id="cloud">
+      <path fill="#c1e5ff" d="M0 10h2V7h4V4h4V1h9v2h3v3h5v2h3v4H0z"/>
+      <path fill="#fff" d="M0 9h2V6h4V3h4V0h9v2h3v3h5v2h3v3H0z"/>
+    </g>
+    <g id="daisy"><path fill="#fff" d="M1 0h1v1h1v1H2v1H1V2H0V1h1z"/><path fill="#ffae13" d="M1 1h1v1H1z"/></g>
+  </defs>
+  <rect width="160" height="90" fill="url(#sky)"/>
+  <path fill="#ffe467" d="M121 10h8v2h3v3h2v9h-2v3h-3v2h-8v-2h-3v-3h-2v-9h2v-3h3z"/>
+  <use href="#cloud" x="17" y="15"/><use href="#cloud" x="107" y="22"/>
+  <use href="#cloud" transform="translate(58 9) scale(.5)"/><use href="#cloud" transform="translate(-12 33) scale(1.5)"/>
+  <use href="#cloud" transform="translate(137 38) scale(.8)"/>
+  <path fill="#6086ce" d="M0 54h11v-3h4v-3h8v2h5v3h10v4h41v-2h8v-3h6v-3h4v-3h5v-3h6v3h6v4h6v3h8v3h32v34H0z"/>
+  <path fill="#daf5ff" d="M98 46h4v-3h6v3h4v3h-5v-2h-3v3h-6z"/>
+  <path fill="#79c341" d="M0 59h54v4h20v-3h13v-2h11v-2h11v-2h13v-2h13v-2h25v40H0z"/>
+  <path fill="#419f48" d="M0 69h75v-4h12v-2h10v-2h12v-2h13v-2h13v-2h25v35H0z"/>
+  <path fill="#b2e956" d="M0 52h18v1h15v2h12v2h9v2h8v2h9v2h8v2h10v2h15v2h56v21H0z"/>
+  <path fill="#8bd643" d="M0 58h21v2h12v2h15v2h13v3h13v2h15v2h25v1h46v18H0z"/>
+  <path fill="#5dbd40" d="M0 68h17v1h14v2h14v2h16v2h13v1h17v-1h12v-2h9v-2h7v-2h9v-2h10v-2h12v-1h10v26H0z"/>
+  <path fill="#25945a" d="M0 82h15v-2h18v-2h12v-1h21v1h11v1h19v-1h18v-2h13v-2h19v-2h14v18H0z"/>
+  <path fill="#126c53" d="M0 86h22v2h21v2H0zm99 4v-2h16v-2h11v-1h21v-3h13v8z"/>
+  <path fill="#ffe780" d="M20 70h2v1h-2zm82 5h2v1h-2zm-34-4h2v1h-2zm-23-7h2v1h-2zm90 3h2v1h-2zm-4 12h3v2h-3zm-75 7h2v1h-2z"/>
+  <use href="#daisy" x="24" y="75"/><use href="#daisy" x="30" y="73"/><use href="#daisy" x="38" y="82"/>
+  <use href="#daisy" x="120" y="82"/><use href="#daisy" x="105" y="79"/><use href="#daisy" x="145" y="69"/>
+</svg>
